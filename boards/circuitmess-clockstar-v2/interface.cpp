@@ -2,18 +2,7 @@
 #include "hal/device.h"
 #include <driver/gpio.h>
 #include <interface.h>
-
-#if defined(__has_include)
-#if __has_include("../../src/core/config.h")
-#include "../../src/core/config.h"
-#elif __has_include("core/config.h")
-#include "core/config.h"
-#elif __has_include("core/configPins.h")
-#include "core/configPins.h"
-#endif
-#else
-#include "core/config.h"
-#endif
+#include "../../src/core/configPins.h"
 
 void _setup_gpio() {
     bruceConfigPins.i2c_bus = {GPIO_NUM_4, GPIO_NUM_5};
