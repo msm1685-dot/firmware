@@ -11,9 +11,10 @@ on:
       environment:
         description: 'Select environment to build'
         required: true
-        default: 'lilygo-t-embed-cc1101'
+        default: 'circuitmess-clockstar-v2'
         type: choice
         options:
+          - "circuitmess-clockstar-v2"
           - "arduino-nesso-n1"
           - "Awok-Mini"
           - "Awok-Touch"
